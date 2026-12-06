@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rock Star Investimentos - controle financeiro com saldo, receitas, despesas, investimentos e metas.">
+  <title>Home | Rock Star Investimentos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen bg-page font-sans text-white">
+
+  <!-- Cabeçalho e menu principal -->
+  <header class="bg-navy">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-3 md:flex-row md:justify-between md:px-8">
+      <a href="index.html" class="shrink-0">
+        <img src="images/logo.png" alt="Rock Star Investimentos" class="h-14 w-auto md:h-20">
+      </a>
+
+      <nav aria-label="Menu principal" class="w-full md:w-auto">
+        <ul class="grid grid-cols-4 gap-2 md:flex md:gap-10">
+          <li>
+            <a href="#" aria-current="page" class="flex flex-col items-center gap-1 text-sm font-semibold text-ice md:text-lg">
+              <span class="flex size-10 items-center justify-center rounded-full bg-ice md:size-12">
+                <svg class="size-5 md:size-6" viewBox="0 0 24 24" fill="none" stroke="#050524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>
+              </span>
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex flex-col items-center gap-1 text-sm font-semibold text-white hover:text-ice md:text-lg">
+              <span class="flex size-10 items-center justify-center rounded-full bg-sky md:size-12">
+                <svg class="size-5 md:size-6" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 9-9 9-9-9z"/></svg>
+              </span>
+              Área Pix
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex flex-col items-center gap-1 text-sm font-semibold text-white hover:text-ice md:text-lg">
+              <span class="flex size-10 items-center justify-center rounded-full bg-sky md:size-12">
+                <svg class="size-5 md:size-6" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg>
+              </span>
+              Extrato
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex flex-col items-center gap-1 text-sm font-semibold text-white hover:text-ice md:text-lg">
+              <span class="flex size-10 items-center justify-center rounded-full bg-sky md:size-12">
+                <svg class="size-5 md:size-6" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
+              </span>
+              Investimentos
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="mx-auto max-w-6xl space-y-6 px-4 py-6 md:px-8 md:py-8">
+    <h1 class="text-3xl font-bold md:text-5xl">Olá, Jacqueline</h1>
+
+    <!-- Saldo e total investido -->
+    <section aria-label="Saldo e investimentos" class="grid gap-6 lg:grid-cols-3">
+      <div class="rounded-2xl bg-card p-5 md:p-7 lg:col-span-2">
+        <p class="text-lg opacity-90">Saldo disponível</p>
+        <p class="mt-1 text-4xl font-bold md:text-6xl">R$ 12.480,50</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#" class="rounded-xl bg-ice px-6 py-3 text-lg font-bold text-navy hover:bg-white">Fazer um Pix</a>
+          <a href="#" class="rounded-xl border-2 border-ice px-6 py-3 text-lg font-bold text-ice hover:bg-ice/10">Ver extrato</a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-card p-5 md:p-7">
+        <p class="text-lg opacity-90">Total investido</p>
+        <p class="mt-1 text-3xl font-bold md:text-5xl">R$ 8.200,00</p>
+        <p class="mt-2 text-lg font-bold text-entrada">+ 1,8% no mês</p>
+      </div>
+    </section>
+
+    <!-- Resumo do mês -->
+    <section aria-label="Resumo do mês" class="grid gap-6 sm:grid-cols-3">
+      <div class="rounded-2xl bg-card p-5">
+        <p class="text-lg opacity-90">Entradas do mês</p>
+        <p class="mt-1 text-3xl font-bold text-entrada">R$ 7.500,00</p>
+      </div>
+      <div class="rounded-2xl bg-card p-5">
+        <p class="text-lg opacity-90">Saídas do mês</p>
+        <p class="mt-1 text-3xl font-bold text-saida">R$ 3.120,00</p>
+      </div>
+      <div class="rounded-2xl bg-card p-5">
+        <p class="text-lg opacity-90">Meta de reserva</p>
+        <p class="mt-1 text-3xl font-bold">65%</p>
+        <div class="mt-3 h-2 rounded-full bg-field" role="progressbar" aria-label="Progresso da meta de reserva" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+          <div class="h-2 w-[65%] rounded-full bg-ice"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Últimas transações -->
+    <section aria-labelledby="titulo-transacoes" class="rounded-2xl bg-card p-5 md:p-7">
+      <h2 id="titulo-transacoes" class="mb-2 text-2xl font-bold md:text-3xl">Últimas transações</h2>
+      <ul class="divide-y divide-white/20">
+        <li class="flex items-center justify-between gap-4 py-4">
+          <div>
+            <p class="text-lg font-semibold">Salário</p>
+            <p class="opacity-80">Entrada · 05/10</p>
+          </div>
+          <p class="whitespace-nowrap text-lg font-bold text-entrada">+ R$ 6.500,00</p>
+        </li>
+        <li class="flex items-center justify-between gap-4 py-4">
+          <div>
+            <p class="text-lg font-semibold">Supermercado</p>
+            <p class="opacity-80">Alimentação · 04/10</p>
+          </div>
+          <p class="whitespace-nowrap text-lg font-bold text-saida">- R$ 312,40</p>
+        </li>
+        <li class="flex items-center justify-between gap-4 py-4">
+          <div>
+            <p class="text-lg font-semibold">Pix para João Silva</p>
+            <p class="opacity-80">Transferência · 03/10</p>
+          </div>
+          <p class="whitespace-nowrap text-lg font-bold text-saida">- R$ 150,00</p>
+        </li>
+        <li class="flex items-center justify-between gap-4 py-4">
+          <div>
+            <p class="text-lg font-semibold">Resgate CDB</p>
+            <p class="opacity-80">Investimentos · 01/10</p>
+          </div>
+          <p class="whitespace-nowrap text-lg font-bold text-entrada">+ R$ 1.000,00</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="px-4 py-6 text-center text-navy">
+    <p>&copy; 2026 Rock Star Investimentos &middot; Projeto Fintech</p>
+  </footer>
+
+</body>
+</html>
